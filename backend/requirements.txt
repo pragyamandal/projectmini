@@ -1,0 +1,2 @@
+# Python Dependencies for Smart Blood Bank Management System
+# List all required packages for the FastAPI application
